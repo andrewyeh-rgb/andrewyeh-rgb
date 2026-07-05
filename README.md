@@ -2,7 +2,7 @@
 
 B.S. Computer Science & Engineering @ Yuan Ze University, Taiwan (GPA 3.88/4.0) — seeking **Summer 2027 SWE / AI / ML / Systems internships in the U.S.**
 
-📍 Taoyuan, Taiwan · 📧 andrewyuntengyeh@gmail.com · 🌐 [LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+📍 Taoyuan, Taiwan · 📧 andrewyuntengyeh@gmail.com · 🌐 [LinkedIn]([https://linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/andrew-yeh-836a0a402/))
 
 ---
 
