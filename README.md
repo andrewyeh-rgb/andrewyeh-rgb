@@ -1,6 +1,6 @@
 # Hi, I'm Andrew Yunteng Yeh 👋
 
-B.S. Computer Science & Engineering @ Yuan Ze University, Taiwan (GPA 3.88/4.0) — seeking **Summer 2027 SWE / AI / ML / Systems internships in the U.S.**
+Incoming MCS Student @ UIUC / B.S. Computer Science & Engineering @ Yuan Ze University, Taiwan (GPA 3.88/4.0) — seeking **Summer 2027 SWE / AI / ML / Systems internships in the U.S.**
 
 📍 Taoyuan, Taiwan · 📧 andrewyuntengyeh@gmail.com · 🌐 [LinkedIn][(https://www.linkedin.com/in/andrew-yeh-836a0a402/)](https://www.linkedin.com/in/andrew-yeh-836a0a402/)
 
