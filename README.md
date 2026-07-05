@@ -36,6 +36,6 @@ Web scraping + Python data analysis + SQL to analyze MLB player and team perform
   Designed an AI-powered search system combining a chatbot with generative NLP for faster, more accurate, user-centric information retrieval.
 
 ## 🎯 What I'm Looking For
-I'm actively seeking **Summer 2026 internships** in Software Engineering, Machine Learning/AI, or Systems. Interested in applied NLP/ML, backend/infra systems, and building products that ship. Open to relocating to the U.S.
+I'm actively seeking **Summer 2027 internships** in Software Engineering, Machine Learning/AI, or Systems. Interested in applied NLP/ML, backend/infra systems, and building products that ship. Open to relocating to the U.S.
 
 📫 Reach me at **andrewyuntengyeh@gmail.com**
