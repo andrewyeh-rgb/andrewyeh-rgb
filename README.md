@@ -1,4 +1,4 @@
-# Hi, I'm Andrew Yunteng Yeh 👋
+# Hi, I'm Andrew Yeh 👋
 
 Incoming MCS Student @ UIUC / B.S. Computer Science & Engineering @ Yuan Ze University, Taiwan (GPA 3.88/4.0) — seeking **Summer 2027 SWE / AI / ML / Systems internships in the U.S.**
 
