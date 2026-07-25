@@ -2,7 +2,7 @@
 
 Incoming MCS Student @ UIUC / B.S. Computer Science & Engineering @ Yuan Ze University, Taiwan (GPA 3.88/4.0) — seeking **Summer 2027 SWE / AI / ML / Systems internships in the U.S.**
 
-📍 Taoyuan, Taiwan · 📧 andrewyuntengyeh@gmail.com · 🌐 [LinkedIn][(https://www.linkedin.com/in/andrew-yeh-836a0a402/)](https://www.linkedin.com/in/andrew-yeh-836a0a402/)
+📍 Taoyuan, Taiwan · 📧 andrewyuntengyeh@gmail.com · 🌐 [LinkedIn](https://www.linkedin.com/in/andrew-yeh-836a0a402/)
 
 ---
 
@@ -12,11 +12,20 @@ Incoming MCS Student @ UIUC / B.S. Computer Science & Engineering @ Yuan Ze Univ
 - Academic Excellence Award (2022)
 
 ## 🛠️ Skills
-- **Languages:** C, C++, C#, Java, Python, JavaScript, SQL, Verilog
-- **Frameworks & Tools:** PyTorch, Docker, MySQL, Android Studio, Unity, Google Colab
+- **Languages:** C, C++, C#, Java, Python, JavaScript, TypeScript, SQL, Verilog
+- **Frameworks & Tools:** PyTorch, FastAPI, React, PostgreSQL, Docker, MySQL, Android Studio, Unity, Google Colab
 - **Spoken:** English (TOEFL 105), Mandarin (native), Taiwanese (native)
 
 ## 🚀 Featured Projects
+
+### 🏋️ [FitLog — Full-Stack Workout Tracker](https://fit-log-zeta.vercel.app) *(live demo)*
+A training log that turns logged sets into actionable coaching: progressive-overload suggestions, plateau alerts, and volume/PR analytics. Built and deployed end to end.
+- **Backend:** FastAPI + SQLAlchemy REST API, Google OAuth login, per-user data isolation, 89 automated tests
+- **Analytics:** weekly volume, personal records, exercise history charts, weight-stall plateau detection
+- **AI features:** natural-language set logging ("bench 60kg 3x10") and per-session training summaries via Groq LLM
+- **Deployment:** Docker API on Render, React SPA on Vercel, PostgreSQL on Neon — including cross-site auth (signed session cookie + Bearer token fallback) and cold-start handling
+- `FastAPI` `React` `TypeScript` `PostgreSQL` `SQLAlchemy` `Docker` `OAuth 2.0` `Vite`
+- 🔒 Source is in a private repository — happy to give a code/architecture walkthrough on request.
 
 ### 🗣️ [Sentiment Analysis on Taiwanese Online Forums (BERT Fine-Tuning)](https://github.com/andrewyeh-rgb/taiwanese-forum-sentiment-analysis)
 Undergraduate graduation research — fine-tuned `bert-base-chinese` for binary sentiment classification, comparing a self-collected Dcard/PTT corpus against public datasets (JD Binary, ANTUSD).
